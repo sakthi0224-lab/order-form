@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html>
+    <head>
+         <meta charset="UTF=8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title>
+            ORDERS
+        </title>
+        <style>
+           
+            body
+            {
+                background-image:url("https://tse2.mm.bing.net/th/id/OIP.VjgXDnszbE_HHMiq0qTfYAHaE9?pid=Api&P=0&h=180");
+                background-size: cover;
+            }
+            .box
+            {
+                border-width: 10px;
+                border-style: dotted;
+                border-radius: 10px;
+                border-color: #E91E63;
+            }
+            h1
+            {
+                text-align: center;
+                font-size: 50px;
+                color:  #C2185B;
+                padding: 10px;
+                margin: 5px;
+                            }
+             p
+             {text-align: center;
+                font-size: 20px;
+                color: #880E4F;
+                padding: 8px;
+                margin-top: 5px;
+             }
+             .border
+             {border: 10px groove #E91E63;
+                border-radius: 15px;
+                border-color: #E91E63;
+                margin: 0 auto;
+                width: 500px;
+             }
+             .form
+             {font-size: 20px;
+                padding: 50px;
+             }
+             .order-button
+             {
+               
+                font-size: 15px;
+                border-radius: 10px;
+                padding: 15px;
+                color: white;
+                cursor: pointer;
+                border: none;
+
+             }
+        </style>
+    </head>
+    <body>
+        <div class="box">
+        <header>
+            <h1> 🎀 Sip & Slice</h1>
+            <p>"Where bubble tea meets the perfect slice."</p>
+        </header>
+        </div><br><br>
+        <div class="border">
+            <div class="form">
+            <form>
+                <label for="fname">Full Name:</label>
+                <input type="text" id="fname" placeholder="Enter name"><br><br>
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" ><br><br>
+                <label for="num">Number:</label>
+                <input type="number" placeholder="+91 XXXXXXXXXX">
+
+            </form>
+            </div></div>
+            <br><br>
+            <div class="border">
+             <div class="form">
+                <form>
+                    <label >Pizza size:</label>
+                    <label for="l">Large</label>
+                    <input type="radio" for="l" name="Pizza size:">
+                    <label for="m">Medium</label>
+                    <input type="radio" name="Pizza size:" for="m>">
+                    <label for="s">Small</label>
+                    <input type="radio" id="s" name="Pizza size:"><br><br>
+                    <label>Crust type:</label>
+                    <select><option>
+                        Thin
+                    </option><option>Thick</option><option>Stuffed</option></select><br><br>
+                    <label>Sauce base:</label>
+                    <select><option>Tomato</option><option>BBQ</option><option>White garlic</option></select><br><br>
+                    <label>Toppings:</label>
+                   <label>Cheese</label>
+                    <input type="checkbox" name="Toppings:"><br><br>
+                    <label>Quantity:</label>
+                    <input type="number" max="5" min="1"><br><br>
+                    <label>Special instructions:</label><br>
+                    <textarea></textarea>
+                </form>
+             </div>
+        </div><br><br>
+        <div class="border">
+            <div class="form">
+                <form>
+                    <label>Drink type:</label>
+                    <label>Milk tea</label>
+                    <input type="radio" name="Drink type:">
+                    <label>Matcha</label>
+                    <input type="radio" name="Drink type">
+                    <label>Taro</label>
+                    <input type="radio" name="Drink type"><br><br>
+                    <label>Sugar level:</label>
+                    <input type="range" min="0%" max="100%" step="25"><br><br>
+                    <label>Add-ons:</label>
+                    <label>Boba</label>
+                    <input type="checkbox" name="Add-ons:">
+                    <label>Pudding</label>
+                    <input type="checkbox" name="Add-ons:">
+                    <label>Jelly</label>
+                    <input type="checkbox" name="Add-ons:"><br><br>
+                    <label>Cup size:</label>
+                    <label>Large</label>
+                    <input type="radio" name="Drink type:">
+                    <label>Medium</label>
+                    <input type="radio" name="Drink type:"><br><br>
+                    <label>Quantity:</label>
+                    <input type="number"  min="1" max="10" ><br><br>
+                                    </form>
+            </div>
+        </div><br><br>
+<div class="border">
+    <div class="form">
+        <form>
+            <label>Delievery Details:</label><br><br>
+                    <label>Delievery</label>
+                    <input type="radio" name="Delievery Details:">
+                     <label>Pickup</label>
+                    <input type="radio" name="Delievery Details:"><br><br>
+                     <label>Delievery Address:</label>
+                     <textarea placeholder="If pickup ignore " rows="5" cols="40" ></textarea><br><br>
+                     <label>Preferred time:</label>
+                     <input type="time" name="Preferred time:">
+        </form>
+    </div>
+</div><br><br>
+<div class="border">
+    <div class="form">
+        <form>
+            <label>Payment methods:</label>
+            <label>Cash</label>
+            <input  type="radio"  name="Payment methods:">
+             <label>Card</label>
+            <input  type="radio" name="Payment methods:">
+             <label>UPI</label>
+            <input  type="radio" name="Payment methods:"><br><br>
+            <label>Promo Code:</label>
+            <input type="text" placeholder="Enter your code here">
+            <button type="button" onclick="applyPromo()">Apply</button>
+            <p id="Promomsg"></p>
+        </form>
+    </div>
+</div><br><br>
+<div class="border">
+<form>
+    <input type="checkbox" id="terms">
+<label for="terms">I agree to the Terms & Conditions</label>
+<div class="order-button">
+    <button type="submit"> 🎀 Place Order</button>
+</div>
+</form>
+ </div>
+</html>
